@@ -1,0 +1,12 @@
+{
+  "variants": {
+    "powered=false,mode=0": {"model":"steelwave_microwave:block/microwave"},
+    "powered=false,mode=1": {"model":"steelwave_microwave:block/microwave"},
+    "powered=false,mode=2": {"model":"steelwave_microwave:block/microwave"},
+    "powered=false,mode=3": {"model":"steelwave_microwave:block/microwave"},
+    "powered=true,mode=0": {"model":"steelwave_microwave:block/microwave_on"},
+    "powered=true,mode=1": {"model":"steelwave_microwave:block/microwave_on"},
+    "powered=true,mode=2": {"model":"steelwave_microwave:block/microwave_on"},
+    "powered=true,mode=3": {"model":"steelwave_microwave:block/microwave_on"}
+  }
+}

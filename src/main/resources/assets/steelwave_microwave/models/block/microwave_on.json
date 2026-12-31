@@ -1,0 +1,4 @@
+{
+  "parent":"steelwave_microwave:block/microwave",
+  "textures":{"north":"steelwave_microwave:block/microwave_front_on"}
+}

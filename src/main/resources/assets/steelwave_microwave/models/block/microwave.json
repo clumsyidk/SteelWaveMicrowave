@@ -1,0 +1,12 @@
+{
+  "parent":"minecraft:block/cube",
+  "textures": {
+    "particle":"steelwave_microwave:block/microwave_front_off",
+    "down":"minecraft:block/gray_concrete",
+    "up":"steelwave_microwave:block/microwave_top",
+    "north":"steelwave_microwave:block/microwave_front_off",
+    "south":"steelwave_microwave:block/microwave_back",
+    "east":"steelwave_microwave:block/microwave_side",
+    "west":"steelwave_microwave:block/microwave_side"
+  }
+}
